@@ -1,0 +1,26 @@
+Attributes : user{
+id >> primary key,
+email >> ,
+phone,
+password,
+role,
+userName>>lastname ,firstname
+},
+
+
+Attributes : product{
+id,
+name,
+stock,
+isDeleted,
+price
+},
+
+
+Relationship : own {
+   
+one user own many product 
+
+},
+
+
